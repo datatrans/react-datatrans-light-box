@@ -22,7 +22,7 @@
     "test": "npm run lint && npm run build",
     "build": "tsup",
     "watch": "tsup --watch",
-    "lint": "eslint ./src --ext .ts,.tsx",
+    "lint": "eslint ./src",
     "example:start": "vite example"
   },
   "peerDependencies": {
