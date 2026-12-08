@@ -29,12 +29,14 @@
     "react": ">=16"
   },
   "devDependencies": {
+    "@eslint/js": "9.39.5",
     "@types/prop-types": "^15.7.5",
     "@types/react": "^18.2.0",
     "@typescript-eslint/parser": "^8.75.0",
     "esbuild": "^0.28.1",
-    "eslint": "10.16.0",
-    "eslint-plugin-react": "^7.32.2",
+    "eslint": "9.39.5",
+    "eslint-plugin-react": "7.37.5",
+    "globals": "16.5.0",
     "prop-types": "^15.6.0",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
